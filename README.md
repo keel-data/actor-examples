@@ -11,5 +11,6 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [linkedin-jobs-guest-api](linkedin-jobs-guest-api/) | Public LinkedIn job postings by keyword and location as JSON, no login, with monitor mode | https://apify.com/loamy_barista/linkedin-jobs-guest-api |
 | [google-maps-places-api](google-maps-places-api/) | Google Maps business listings (name, phone, website, rating, address) as JSON, no reviewer data | https://apify.com/loamy_barista/google-maps-places-api |
 | [google-news-rss-api](google-news-rss-api/) | Google News articles by keyword, topic and country as JSON, with monitor mode for news alerts | https://apify.com/loamy_barista/google-news-rss-api |
+| [website-contact-info-api](website-contact-info-api/) | Business emails, phones, social pages and address from company websites as JSON, with monitor mode | https://apify.com/loamy_barista/website-contact-info-api |
 
 More folders are added one per day.
