@@ -8,6 +8,7 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [ats-job-board-scraper](ats-job-board-scraper/) | Open jobs from any Greenhouse, Lever or Ashby board as flat JSON, with monitor mode | https://apify.com/loamy_barista/ats-job-board-scraper |
 | [remote-jobs-aggregator](remote-jobs-aggregator/) | Remote jobs from Himalayas, Remote OK, We Work Remotely, Jobicy and Arbeitnow as one de-duplicated JSON list, with monitor mode | https://apify.com/loamy_barista/remote-jobs-aggregator |
 | [url-to-markdown](url-to-markdown/) | Public web pages to clean Markdown, text or links for LLMs and RAG, with monitor mode | https://apify.com/loamy_barista/url-to-markdown |
+| [pdf-text-extractor](pdf-text-extractor/) | PDF URLs to text with page markers and metadata for LLMs and RAG, flat price per PDF | https://apify.com/loamy_barista/pdf-text-extractor |
 | [linkedin-jobs-guest-api](linkedin-jobs-guest-api/) | Public LinkedIn job postings by keyword and location as JSON, no login, with monitor mode | https://apify.com/loamy_barista/linkedin-jobs-guest-api |
 | [google-maps-places-api](google-maps-places-api/) | Google Maps business listings (name, phone, website, rating, address) as JSON, no reviewer data | https://apify.com/loamy_barista/google-maps-places-api |
 | [google-news-rss-api](google-news-rss-api/) | Google News articles by keyword, topic and country as JSON, with monitor mode for news alerts | https://apify.com/loamy_barista/google-news-rss-api |

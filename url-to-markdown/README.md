@@ -77,6 +77,13 @@ console.log(items[0].markdown.slice(0, 200));
 
 More scripts: [examples/](examples/) (`run.py`, `run.js`, `monitor_docs.py`, `chunk_for_rag.py`).
 
+## Ready-made task examples
+Open one on the Store, check the input, click Start:
+- [Fetch a web page as Markdown for an AI agent](https://apify.com/loamy_barista/url-to-markdown/examples/fetch-page-as-markdown-for-ai-agent)
+- [Monitor competitor pricing pages for changes](https://apify.com/loamy_barista/url-to-markdown/examples/monitor-pricing-pages-for-changes)
+- [Convert documentation pages to Markdown for RAG](https://apify.com/loamy_barista/url-to-markdown/examples/docs-site-pages-to-markdown-for-rag)
+- [Track terms of service and privacy policy changes](https://apify.com/loamy_barista/url-to-markdown/examples/track-terms-and-privacy-policy-changes)
+
 ## Input (main fields)
 - `urls`: public pages to convert. `url` (single string) and `startUrls` are also accepted, so inputs written for
   apify/web-fetch work unchanged.

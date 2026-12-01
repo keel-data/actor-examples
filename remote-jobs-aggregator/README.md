@@ -66,6 +66,13 @@ console.log(items.length);
 
 More scripts: [examples/](examples/) (`run.py`, `run.js`, `monitor_daily.py`).
 
+## Ready-made task examples
+Open one on the Store, check the input, click Start:
+- [Daily alert: new remote Python jobs](https://apify.com/loamy_barista/remote-jobs-aggregator/examples/daily-remote-python-jobs-alert)
+- [All remote jobs posted in the last 7 days](https://apify.com/loamy_barista/remote-jobs-aggregator/examples/remote-jobs-posted-this-week)
+- [Remote data analyst and data engineer jobs](https://apify.com/loamy_barista/remote-jobs-aggregator/examples/remote-data-analyst-and-data-engineer-jobs)
+- [Remote product design and UX jobs](https://apify.com/loamy_barista/remote-jobs-aggregator/examples/remote-design-and-ux-jobs)
+
 ## Input (main fields)
 - `keywords`, `excludeKeywords`: keep or drop jobs by words in the title, category or tags.
 - `sources`: any of himalayas, remoteok, weworkremotely, jobicy, arbeitnow (default all five).

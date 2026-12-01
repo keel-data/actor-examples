@@ -67,6 +67,14 @@ console.log(items.length);
 
 More scripts: [examples/](examples/) (`run.py`, `run.js`, `monitor_daily.py`).
 
+## Ready-made task examples
+Open one on the Store, check the input, click Start:
+- [Hiring signals: new jobs at target companies](https://apify.com/loamy_barista/ats-job-board-scraper/examples/track-new-jobs-at-target-companies)
+- [Machine learning and AI jobs at top AI companies](https://apify.com/loamy_barista/ats-job-board-scraper/examples/ai-and-ml-jobs-at-ai-companies)
+- [Remote software engineering jobs from company boards](https://apify.com/loamy_barista/ats-job-board-scraper/examples/remote-engineering-jobs-greenhouse-lever-ashby)
+- [Sales and account executive jobs posted this week](https://apify.com/loamy_barista/ats-job-board-scraper/examples/sales-jobs-posted-last-7-days)
+- [Search jobs by keyword across Greenhouse, Lever and Ashby](https://apify.com/loamy_barista/ats-job-board-scraper/examples/search-jobs-by-keyword-across-ats-boards)
+
 ## Input (main fields)
 - `companies`: board URLs, `provider:slug` (`greenhouse:airbnb`), bare slugs, or plain company names.
 - `keywords`, `excludeKeywords`, `departments`, `locations`, `remoteOnly`, `maxAgeDays`: optional filters.
