@@ -7,31 +7,31 @@ feed, so no proxies and no login. Every row carries the source name and a link b
 Built by Keel Data. Store page: https://apify.com/loamy_barista/remote-jobs-aggregator
 
 ## Sample output
-Real output from a platform run on 2026-11-25 (input: keywords "engineer", maxAgeDays 14, maxItems 40; descriptions
-shortened here). The run returned 40 jobs: Jobicy 15, Himalayas 13, Remote OK 5, Arbeitnow 4, We Work Remotely 3.
+Real output from a platform run on 2026-12-02 (input: keywords "engineer", maxAgeDays 14, maxItems 40; descriptions
+shortened here). The run returned 40 jobs: Himalayas 17, Remote OK 7, Jobicy 6, Arbeitnow 5, We Work Remotely 5.
 Full sample: [sample-output.json](sample-output.json).
 
 ```json
 {
-  "jobId": "himalayas:https://himalayas.app/companies/niki-digital-engineering/jobs/engineer-management-of-weight-data-in-vehicle-development",
-  "title": "Engineer - Management of Weight Data in Vehicle Development",
-  "company": "NIKI Digital Engineering",
+  "jobId": "himalayas:https://himalayas.app/companies/keystone-experts-and-engineers/jobs/mechanical-electrical-engineer-9395121310",
+  "title": "Mechanical / Electrical Engineer",
+  "company": "Keystone Experts and Engineers",
   "source": "Himalayas",
-  "sourceUrl": "https://himalayas.app/companies/niki-digital-engineering/jobs/engineer-management-of-weight-data-in-vehicle-development?utm_source=api",
-  "applyUrl": "https://himalayas.app/companies/niki-digital-engineering/jobs/engineer-management-of-weight-data-in-vehicle-development?utm_source=api",
-  "category": "Weight-Data-Engineer, Vehicle-Development-Engineer, Automotive-Engineer, Mechanical-Engineer, Electrical-Engineer",
+  "sourceUrl": "https://himalayas.app/companies/keystone-experts-and-engineers/jobs/mechanical-electrical-engineer-9395121310?utm_source=api",
+  "applyUrl": "https://himalayas.app/companies/keystone-experts-and-engineers/jobs/mechanical-electrical-engineer-9395121310?utm_source=api",
+  "category": "Forensic-Engineer, Mechanical-Engineer, Electrical-Engineer, Forensic-Investigator, Professional-Engineer-(PE), Electromechanical-Engineer, Mechanical-and-Electrical-Engineering",
   "tags": null,
-  "employmentType": "Full Time",
+  "employmentType": "Contractor",
   "seniority": "Mid-level",
-  "locationRestrictions": "Greece",
+  "locationRestrictions": "United States",
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
-  "postedAt": "2026-11-20T02:02:00Z",
-  "companyLogo": "https://cdn-images.himalayas.app/4za9ut22z63copri77i80tw1xmkr",
-  "descriptionText": "NIKI is looking for Electrical/Mechanical Engineers, Physicists, and Mathematicians holding a Ph.D., M.Sc, or similar di",
-  "dedupKey": "niki-digital-engineering-engineer-management-of-weight-data-in-vehicle-development",
-  "scrapedAt": "2026-11-25T23:10:24.334285Z"
+  "postedAt": "2026-12-02T16:52:46Z",
+  "companyLogo": null,
+  "descriptionText": "When answers matter most, Keystone Experts & Engineers deliver. Keystone specializes in forensic engineering and investigative services for commercial and residential structures, vehicles, and product",
+  "dedupKey": "keystone-experts-and-engineers-mechanical-electrical-engineer",
+  "scrapedAt": "2026-12-02T23:10:51.873232Z"
 }
 ```
 
