@@ -6,6 +6,13 @@ feed, so no proxies and no login. Every row carries the source name and a link b
 
 Built by Keel Data. Store page: https://apify.com/loamy_barista/remote-jobs-aggregator
 
+**Use it from an AI agent (MCP):** add `https://mcp.apify.com/?tools=loamy_barista/remote-jobs-aggregator` as a remote MCP server URL in any MCP client; the Actor then appears as one tool.
+
+**Start with a ready-made example:**
+- [Daily alert: new remote Python jobs](https://apify.com/loamy_barista/remote-jobs-aggregator/examples/daily-remote-python-jobs-alert)
+- [All remote jobs posted in the last 7 days](https://apify.com/loamy_barista/remote-jobs-aggregator/examples/remote-jobs-posted-this-week)
+- [Remote data analyst and data engineer jobs](https://apify.com/loamy_barista/remote-jobs-aggregator/examples/remote-data-analyst-and-data-engineer-jobs)
+
 ## Sample output
 Real output from a platform run on 2026-12-02 (input: keywords "engineer", maxAgeDays 14, maxItems 40; descriptions
 shortened here). The run returned 40 jobs: Himalayas 17, Remote OK 7, Jobicy 6, Arbeitnow 5, We Work Remotely 5.

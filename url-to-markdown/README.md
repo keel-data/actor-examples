@@ -6,6 +6,13 @@ cap characters per page to fit a context window, and use monitor mode to get onl
 
 Built by Keel Data. Store page: https://apify.com/loamy_barista/url-to-markdown
 
+**Use it from an AI agent (MCP):** add `https://mcp.apify.com/?tools=loamy_barista/url-to-markdown` as a remote MCP server URL in any MCP client; the Actor then appears as one tool.
+
+**Start with a ready-made example:**
+- [Fetch a web page as Markdown for an AI agent](https://apify.com/loamy_barista/url-to-markdown/examples/fetch-page-as-markdown-for-ai-agent)
+- [Monitor competitor pricing pages for changes](https://apify.com/loamy_barista/url-to-markdown/examples/monitor-pricing-pages-for-changes)
+- [Convert documentation pages to Markdown for RAG](https://apify.com/loamy_barista/url-to-markdown/examples/docs-site-pages-to-markdown-for-rag)
+
 ## Sample output
 Real output from a platform run on 2026-11-26 (3 pages, `maxCharsPerPage` 1500, so `truncated` is true; the markdown
 field is shortened again below). Full sample: [sample-output.json](sample-output.json).

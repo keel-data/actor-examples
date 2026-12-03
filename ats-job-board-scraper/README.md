@@ -6,6 +6,13 @@ proxies and no login.
 
 Built by Keel Data. Store page: https://apify.com/loamy_barista/ats-job-board-scraper
 
+**Use it from an AI agent (MCP):** add `https://mcp.apify.com/?tools=loamy_barista/ats-job-board-scraper` as a remote MCP server URL in any MCP client; the Actor then appears as one tool.
+
+**Start with a ready-made example:**
+- [Hiring signals: new jobs at target companies](https://apify.com/loamy_barista/ats-job-board-scraper/examples/track-new-jobs-at-target-companies)
+- [Machine learning and AI jobs at top AI companies](https://apify.com/loamy_barista/ats-job-board-scraper/examples/ai-and-ml-jobs-at-ai-companies)
+- [Remote software engineering jobs from company boards](https://apify.com/loamy_barista/ats-job-board-scraper/examples/remote-engineering-jobs-greenhouse-lever-ashby)
+
 ## Sample output
 Real output from a platform run on 2026-11-24 (60 jobs from 3 boards, descriptions shortened here).
 Full sample: [sample-output.json](sample-output.json).

@@ -6,6 +6,13 @@ No browser and no OCR engine, so runs are fast and cheap. Flat price per PDF, no
 
 Built by Keel Data. Store page: https://apify.com/loamy_barista/pdf-text-extractor
 
+**Use it from an AI agent (MCP):** add `https://mcp.apify.com/?tools=loamy_barista/pdf-text-extractor` as a remote MCP server URL in any MCP client; the Actor then appears as one tool.
+
+**Start with a ready-made example:**
+- [Research paper PDFs to text for RAG](https://apify.com/loamy_barista/pdf-text-extractor/examples/research-paper-pdfs-to-text-for-rag)
+- [Extract text from government form PDFs](https://apify.com/loamy_barista/pdf-text-extractor/examples/government-form-pdfs-to-text)
+- [Turn technical standards and RFC PDFs into text](https://apify.com/loamy_barista/pdf-text-extractor/examples/technical-standards-pdfs-to-text)
+
 ## Sample output
 Real output from a platform run on 2026-12-01 (default input, `maxCharsPerPdf` 1500, so `textTruncated` is true on the
 longer files). Full sample: [sample-output.json](sample-output.json).
