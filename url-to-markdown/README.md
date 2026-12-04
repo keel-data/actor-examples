@@ -11,6 +11,7 @@ Built by Keel Data. Store page: https://apify.com/loamy_barista/url-to-markdown
 **Start with a ready-made example:**
 - [Fetch a web page as Markdown for an AI agent](https://apify.com/loamy_barista/url-to-markdown/examples/fetch-page-as-markdown-for-ai-agent)
 - [Monitor competitor pricing pages for changes](https://apify.com/loamy_barista/url-to-markdown/examples/monitor-pricing-pages-for-changes)
+- [Web pages to RAG chunks for a vector database](https://apify.com/loamy_barista/url-to-markdown/examples/web-pages-to-rag-chunks-for-vector-database)
 - [Convert documentation pages to Markdown for RAG](https://apify.com/loamy_barista/url-to-markdown/examples/docs-site-pages-to-markdown-for-rag)
 
 ## Sample output
@@ -91,6 +92,34 @@ Open one on the Store, check the input, click Start:
 - [Convert documentation pages to Markdown for RAG](https://apify.com/loamy_barista/url-to-markdown/examples/docs-site-pages-to-markdown-for-rag)
 - [Track terms of service and privacy policy changes](https://apify.com/loamy_barista/url-to-markdown/examples/track-terms-and-privacy-policy-changes)
 
+## RAG chunks (new)
+Set `chunkSize` (tokens) and `chunkOverlap` and each page also returns a `chunks` array, ready for an embedding model. Each
+chunk carries `text`, `tokenEstimate`, `headingPath`, `title`, `url`, `chunkIndex` and `chunkCount`. Input names from
+website-content-crawler and rag-web-browser are accepted as aliases. Task page:
+[Web pages to RAG chunks for a vector database](https://apify.com/loamy_barista/url-to-markdown/examples/web-pages-to-rag-chunks-for-vector-database).
+
+Real run on 2026-12-04 (run sxKw6SmQVuezfrF2t, `chunkSize` 400, `chunkOverlap` 50, usage $0.00019): one react.dev page, 3,955 words, 19 chunks.
+
+| chunkIndex | tokenEstimate | headingPath |
+|---|---|---|
+| 0 | 305 | Thinking in React |
+| 1 | 390 | Thinking in React > Start with the mockup |
+| 2 | 356 | Thinking in React > Step 1: Break the UI into a component hierarchy |
+| 3 | 391 | Thinking in React > Step 2: Build a static version in React |
+
+Shortened sample: [sample-output-chunks.json](sample-output-chunks.json).
+
+```python
+run = client.actor("loamy_barista/url-to-markdown").call(run_input={
+    "urls": ["https://react.dev/learn/thinking-in-react"],
+    "chunkSize": 400,
+    "chunkOverlap": 50,
+})
+for page in client.dataset(run["defaultDatasetId"]).iterate_items():
+    for c in page["chunks"]:
+        print(c["chunkIndex"], c["tokenEstimate"], c["headingPath"])
+```
+
 ## Input (main fields)
 - `urls`: public pages to convert. `url` (single string) and `startUrls` are also accepted, so inputs written for
   apify/web-fetch work unchanged.
@@ -98,6 +127,7 @@ Open one on the Store, check the input, click Start:
 - `onlyMainContent`: drop navigation, footers and banners (on by default).
 - `maxCharsPerPage`: cut each field to fit a context window; `truncated` shows when it applied.
 - `onlyNew` and `monitorId`: monitor mode, only new or changed pages on each scheduled run.
+- `chunkSize`, `chunkOverlap`: RAG chunks with heading paths.
 - `maxItems`: spend cap.
 
 ## Pricing example

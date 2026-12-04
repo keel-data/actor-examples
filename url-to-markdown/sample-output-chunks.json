@@ -1,0 +1,51 @@
+{
+ "url": "https://react.dev/learn/thinking-in-react",
+ "title": "Thinking in React \u2013 React",
+ "status": "ok",
+ "wordCount": 3955,
+ "chunkCount": 19,
+ "robotsTxt": "allowed",
+ "fetchedAt": "2026-12-04T23:09:27.790471Z",
+ "chunks": [
+  {
+   "chunkIndex": 0,
+   "chars": 1218,
+   "tokenEstimate": 305,
+   "headingPath": "Thinking in React \u2013 React",
+   "title": "Thinking in React \u2013 React",
+   "url": "https://react.dev/learn/thinking-in-react",
+   "chunkCount": 19,
+   "text": "# Thinking in React \u2013 React\n\n[Learn React](https://react.dev/learn)\n\n[Quick Start](https://react.dev/learn)\n\n# Thinking in React\n\nReact can change how you think about the designs you look at and the apps you build. When you build a user interface with React, you will first break it apart into pieces"
+  },
+  {
+   "chunkIndex": 1,
+   "chars": 1559,
+   "tokenEstimate": 390,
+   "headingPath": "Thinking in React > Start with the mockup",
+   "title": "Thinking in React \u2013 React",
+   "url": "https://react.dev/learn/thinking-in-react",
+   "chunkCount": 19,
+   "text": "\"$2\", stocked: true, name: \"Spinach\" },\\\n\n{ category: \"Vegetables\", price: \"$4\", stocked: false, name: \"Pumpkin\" },\\\n\n{ category: \"Vegetables\", price: \"$1\", stocked: true, name: \"Peas\" }\\\n\n]\n```\n\nThe mockup looks like this:\n\n![](https://react.dev/images/docs/s_thinking-in-react_ui.png)\n\nTo implement"
+  },
+  {
+   "chunkIndex": 2,
+   "chars": 1421,
+   "tokenEstimate": 356,
+   "headingPath": "Thinking in React > Step 1: Break the UI into a component hierarchy",
+   "title": "Thinking in React \u2013 React",
+   "url": "https://react.dev/learn/thinking-in-react",
+   "chunkCount": 19,
+   "text": "That\u2019s because UI and data models often have the same information architecture\u2014that is, the same shape. Separate your UI into components, where each component matches one piece of your data model.\n\nThere are five components on this screen:\n\n![](https://react.dev/images/docs/s_thinking-in-react_ui_ou"
+  },
+  {
+   "chunkIndex": 3,
+   "chars": 1562,
+   "tokenEstimate": 391,
+   "headingPath": "Thinking in React > Step 2: Build a static version in React",
+   "title": "Thinking in React \u2013 React",
+   "url": "https://react.dev/learn/thinking-in-react",
+   "chunkCount": 19,
+   "text": "should appear as a child in the hierarchy:\n\n- `FilterableProductTable`\n  - `SearchBar`\n  - `ProductTable`\n    - `ProductCategoryRow`\n    - `ProductRow`\n\n## Step 2: Build a static version in React\n\nNow that you have your component hierarchy, it\u2019s time to implement your app. The most straightforward a"
+  }
+ ]
+}
