@@ -16,5 +16,6 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [email-domain-verifier](email-domain-verifier/) | Bulk email check from MX, disposable-domain, typo and SPF/DMARC data, no SMTP probing | https://apify.com/loamy_barista/email-domain-verifier |
 | [website-contact-info-api](website-contact-info-api/) | Business emails, phones, social pages and address from company websites as JSON, with monitor mode | https://apify.com/loamy_barista/website-contact-info-api |
 | [career-site-jobs-api](career-site-jobs-api/) | Open jobs from 294 employers or your own career sites across six ATS platforms as flat JSON, with salary where published | https://apify.com/loamy_barista/career-site-jobs-api |
+| [website-tech-stack-detector](website-tech-stack-detector/) | Technology stack of any website (CMS, ecommerce, analytics, pixels, hosting) as flat JSON with evidence, with monitor mode for stack changes | https://apify.com/loamy_barista/website-tech-stack-detector |
 
 More folders are added one per day.
