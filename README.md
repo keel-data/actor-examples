@@ -18,5 +18,6 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [career-site-jobs-api](career-site-jobs-api/) | Open jobs from 294 employers or your own career sites across six ATS platforms as flat JSON, with salary where published | https://apify.com/loamy_barista/career-site-jobs-api |
 | [website-tech-stack-detector](website-tech-stack-detector/) | Technology stack of any website (CMS, ecommerce, analytics, pixels, hosting) as flat JSON with evidence, with monitor mode for stack changes | https://apify.com/loamy_barista/website-tech-stack-detector |
 | [tennis-explorer-results-odds](tennis-explorer-results-odds/) | Tennis Explorer (TennisExplorer) results, schedule and pre-match odds for ATP, WTA, Challenger and ITF as flat JSON, with monitor mode for odds movement | https://apify.com/loamy_barista/tennis-explorer-results-odds |
+| [forexfactory-calendar-monitor](forexfactory-calendar-monitor/) | ForexFactory (Forex Factory) economic calendar as flat JSON with impact, forecast and previous values, with monitor mode for release alerts | https://apify.com/loamy_barista/forexfactory-calendar-monitor |
 
 More folders are added one per day.
