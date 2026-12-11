@@ -22,5 +22,6 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [builtin-jobs-api](builtin-jobs-api/) | Built In (BuiltIn) job postings with salary numbers, remote flag and an only-new monitor mode for job alerts | https://apify.com/loamy_barista/builtin-jobs-api |
 | [smartrecruiters-jobs-api](smartrecruiters-jobs-api/) | SmartRecruiters (Smart Recruiters) job postings from any company careers board, with an only-new monitor mode for job alerts | https://apify.com/loamy_barista/smartrecruiters-jobs-api |
 | [dexscreener-pairs-api](dexscreener-pairs-api/) | DexScreener (Dex Screener) new token pairs, search and watchlists as flat JSON from the official API, with monitor mode for new-pair and price-move alerts | https://apify.com/loamy_barista/dexscreener-pairs-api |
+| [ted-europa-tenders-monitor](ted-europa-tenders-monitor/) | TED Europa (Tenders Electronic Daily) EU public tenders by CPV, country and deadline as flat JSON, with monitor mode for new-tender alerts | https://apify.com/loamy_barista/ted-europa-tenders-monitor |
 
 More folders are added one per day.
