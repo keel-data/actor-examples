@@ -24,5 +24,6 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [dexscreener-pairs-api](dexscreener-pairs-api/) | DexScreener (Dex Screener) new token pairs, search and watchlists as flat JSON from the official API, with monitor mode for new-pair and price-move alerts | https://apify.com/loamy_barista/dexscreener-pairs-api |
 | [ted-europa-tenders-monitor](ted-europa-tenders-monitor/) | TED Europa (Tenders Electronic Daily) EU public tenders by CPV, country and deadline as flat JSON, with monitor mode for new-tender alerts | https://apify.com/loamy_barista/ted-europa-tenders-monitor |
 | [usaspending-awards-monitor](usaspending-awards-monitor/) | U.S. federal contract, grant and loan awards from USAspending.gov by keyword, agency, NAICS and amount as flat JSON, with monitor mode for new-award alerts | https://apify.com/loamy_barista/usaspending-awards-monitor |
+| [wayback-snapshot-monitor](wayback-snapshot-monitor/) | Wayback Machine (Archive.org) capture history of any URL or site as flat JSON, with change detection and monitor mode for page-change and new-page alerts | https://apify.com/loamy_barista/wayback-snapshot-monitor |
 
 More folders are added one per day.
