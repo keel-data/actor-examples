@@ -25,5 +25,7 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [ted-europa-tenders-monitor](ted-europa-tenders-monitor/) | TED Europa (Tenders Electronic Daily) EU public tenders by CPV, country and deadline as flat JSON, with monitor mode for new-tender alerts | https://apify.com/loamy_barista/ted-europa-tenders-monitor |
 | [usaspending-awards-monitor](usaspending-awards-monitor/) | U.S. federal contract, grant and loan awards from USAspending.gov by keyword, agency, NAICS and amount as flat JSON, with monitor mode for new-award alerts | https://apify.com/loamy_barista/usaspending-awards-monitor |
 | [wayback-snapshot-monitor](wayback-snapshot-monitor/) | Wayback Machine (Archive.org) capture history of any URL or site as flat JSON, with change detection and monitor mode for page-change and new-page alerts | https://apify.com/loamy_barista/wayback-snapshot-monitor |
+| [us-business-registry-kyb-monitor](us-business-registry-kyb-monitor/) | US state business registry search (Colorado, New York, Connecticut, Oregon) by name, ID or new registrations as flat JSON, with monitor mode for KYB status-change alerts | https://apify.com/loamy_barista/us-business-registry-kyb-monitor |
+| [oddsportal-results-odds-monitor](oddsportal-results-odds-monitor/) | OddsPortal (Odds Portal) finished-match results with average and best closing odds, implied probabilities and margin as flat JSON, with monitor mode for new results | https://apify.com/loamy_barista/oddsportal-results-odds-monitor |
 
 More folders are added one per day.
