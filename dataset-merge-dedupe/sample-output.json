@@ -1,0 +1,52 @@
+[
+  {
+    "Name": "Afghanistan",
+    "Code": "AF",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Albania",
+    "Code": "AL",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Algeria",
+    "Code": "DZ",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "American Samoa",
+    "Code": "AS",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Andorra",
+    "Code": "AD",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Angola",
+    "Code": "AO",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Anguilla",
+    "Code": "AI",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Antarctica",
+    "Code": "AQ",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Antigua and Barbuda",
+    "Code": "AG",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  },
+  {
+    "Name": "Argentina",
+    "Code": "AR",
+    "__datasetId__": "https://raw.githubusercontent.com/datasets/country-list/master/data.csv"
+  }
+]

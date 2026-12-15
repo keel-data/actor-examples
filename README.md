@@ -27,5 +27,6 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [wayback-snapshot-monitor](wayback-snapshot-monitor/) | Wayback Machine (Archive.org) capture history of any URL or site as flat JSON, with change detection and monitor mode for page-change and new-page alerts | https://apify.com/loamy_barista/wayback-snapshot-monitor |
 | [us-business-registry-kyb-monitor](us-business-registry-kyb-monitor/) | US state business registry search (Colorado, New York, Connecticut, Oregon) by name, ID or new registrations as flat JSON, with monitor mode for KYB status-change alerts | https://apify.com/loamy_barista/us-business-registry-kyb-monitor |
 | [oddsportal-results-odds-monitor](oddsportal-results-odds-monitor/) | OddsPortal (Odds Portal) finished-match results with average and best closing odds, implied probabilities and margin as flat JSON, with monitor mode for new results | https://apify.com/loamy_barista/oddsportal-results-odds-monitor |
+| [dataset-merge-dedupe](dataset-merge-dedupe/) | Merge Apify datasets, CSV, JSON and Google Sheets and remove duplicate rows by field, with an only-new monitor mode; a drop-in input match for dedup-datasets | https://apify.com/loamy_barista/dataset-merge-dedupe |
 
 More folders are added one per day.
