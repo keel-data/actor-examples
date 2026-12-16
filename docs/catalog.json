@@ -1,0 +1,77 @@
+{
+ "publisher": "Keel Data",
+ "updated": "2026-12-16",
+ "actors": [
+  {
+   "actor": "dataset-merge-dedupe",
+   "name": "Dataset Merge and Dedupe",
+   "store_url": "https://apify.com/loamy_barista/dataset-merge-dedupe",
+   "cost": "$0.0002 per output row (10,000 unique rows = $2.00) plus $0.00005 per run start. Removed duplicates and failed runs are not charged.",
+   "description": "Merges Apify datasets, public CSV or JSON files and shared Google Sheets into one list and removes duplicate rows by the fields you choose. Rows come back unchanged, in source order, first copy kept. Runs with limited permissions.",
+   "guide": "https://keel-data-actor-guides.static.hf.space/how-to-deduplicate-and-merge-apify-datasets.html",
+   "use_case": "https://keel-data-actor-guides.static.hf.space/only-new-rows-from-a-scheduled-scraper.html",
+   "github": "https://github.com/keel-data/actor-examples/tree/main/dataset-merge-dedupe",
+   "mcp": "https://mcp.apify.com/?tools=loamy_barista/dataset-merge-dedupe",
+   "task_pages": [
+    "https://apify.com/loamy_barista/dataset-merge-dedupe/examples/daily-only-new-rows-from-a-csv-feed",
+    "https://apify.com/loamy_barista/dataset-merge-dedupe/examples/dedupe-csv-by-one-column",
+    "https://apify.com/loamy_barista/dataset-merge-dedupe/examples/merge-two-csv-files-and-dedupe",
+    "https://apify.com/loamy_barista/dataset-merge-dedupe/examples/only-new-items-across-daily-scraper-runs"
+   ],
+   "sample_run": "Platform run GkVBRjv7HsmNnhFO5 on 2026-12-15: a public country-list CSV (249 rows) passed twice, deduped on Code. 498 rows read, 249 unique, 249 duplicates removed, 0.3 s, platform usage $0.0002."
+  },
+  {
+   "actor": "us-business-registry-kyb-monitor",
+   "name": "US Business Registry KYB Monitor",
+   "store_url": "https://apify.com/loamy_barista/us-business-registry-kyb-monitor",
+   "cost": "$0.003 per entity record ($3 per 1,000). Unchanged entities in monitor mode, empty runs and failed runs are free.",
+   "description": "Searches US state business registries (Colorado, New York, Connecticut, Oregon) by name, entity ID or new registrations and returns flat JSON. Monitor mode alerts on new and changed entities. Business fields only: no natural-person fields.",
+   "guide": "https://keel-data-actor-guides.static.hf.space/how-to-check-a-business-in-us-state-registries.html",
+   "use_case": "https://keel-data-actor-guides.static.hf.space/kyb-vendor-status-change-alerts.html",
+   "github": "https://github.com/keel-data/actor-examples/tree/main/us-business-registry-kyb-monitor",
+   "mcp": "https://mcp.apify.com/?tools=loamy_barista/us-business-registry-kyb-monitor",
+   "task_pages": [
+    "https://apify.com/loamy_barista/us-business-registry-kyb-monitor/examples/check-a-company-name-in-four-state-registries",
+    "https://apify.com/loamy_barista/us-business-registry-kyb-monitor/examples/kyb-vendor-status-watchlist-alerts",
+    "https://apify.com/loamy_barista/us-business-registry-kyb-monitor/examples/new-business-registrations-last-7-days",
+    "https://apify.com/loamy_barista/us-business-registry-kyb-monitor/examples/verify-an-exact-business-name-before-onboarding"
+   ],
+   "sample_run": "Platform run RiSzxtCHJaGkzN916 on 2026-12-14: default input (new registrations in the last 7 days, 25 per state), 100 rows, platform usage $0.0001."
+  },
+  {
+   "actor": "ted-europa-tenders-monitor",
+   "name": "TED Europa Tenders Monitor",
+   "store_url": "https://apify.com/loamy_barista/ted-europa-tenders-monitor",
+   "cost": "$0.0008 per tender notice ($0.80 per 1,000) plus $0.00005 per run start. A 200-notice run cost $0.0012 in platform usage on 2026-12-11.",
+   "description": "EU public tenders from TED Europa (Tenders Electronic Daily) as flat JSON from the official TED Search API: filter by keyword, CPV code, country, notice type, value and deadline. Includes a deadline countdown. Monitor mode returns only tenders you have not seen. Contact persons are not returned.",
+   "guide": "https://keel-data-actor-guides.static.hf.space/how-to-get-eu-tender-alerts-from-ted-europa.html",
+   "use_case": "https://keel-data-actor-guides.static.hf.space/daily-it-tender-alerts-germany-austria.html",
+   "github": "https://github.com/keel-data/actor-examples/tree/main/ted-europa-tenders-monitor",
+   "mcp": "https://mcp.apify.com/?tools=loamy_barista/ted-europa-tenders-monitor",
+   "task_pages": [
+    "https://apify.com/loamy_barista/ted-europa-tenders-monitor/examples/ted-daily-it-tenders-germany-austria",
+    "https://apify.com/loamy_barista/ted-europa-tenders-monitor/examples/ted-cybersecurity-tenders-eu",
+    "https://apify.com/loamy_barista/ted-europa-tenders-monitor/examples/ted-open-construction-tenders-over-1m",
+    "https://apify.com/loamy_barista/ted-europa-tenders-monitor/examples/ted-contract-awards-france-this-week"
+   ],
+   "sample_run": "Platform run cMjPcjS1lSrrHNpX1 on 2026-12-11: CPV 72000000 (IT services), countries DEU and AUT, open deadlines only; 29 notices matched, usage $0.0001."
+  },
+  {
+   "actor": "vuln-feed-monitor",
+   "name": "CVE and CISA KEV Monitor",
+   "store_url": "https://apify.com/loamy_barista/vuln-feed-monitor",
+   "cost": "$0.001 per CVE returned (1,000 CVEs = $1.00) plus $0.00005 per run start. Empty and failed runs charge only the start event.",
+   "description": "New CVEs from the NVD as flat JSON, each row joined with CISA Known Exploited Vulnerabilities (KEV) status and the FIRST EPSS exploit probability. Monitor mode returns only unseen CVEs plus older CVEs CISA has just added to KEV.",
+   "guide": "https://keel-data-actor-guides.static.hf.space/how-to-monitor-new-cves-and-cisa-kev.html",
+   "use_case": "https://keel-data-actor-guides.static.hf.space/daily-exploited-vulnerability-alerts-for-your-stack.html",
+   "github": "https://github.com/keel-data/actor-examples/tree/main/vuln-feed-monitor",
+   "mcp": "https://mcp.apify.com/?tools=loamy_barista/vuln-feed-monitor",
+   "task_pages": [
+    "https://apify.com/loamy_barista/vuln-feed-monitor/examples/daily-alert-cves-exploited-in-the-wild",
+    "https://apify.com/loamy_barista/vuln-feed-monitor/examples/new-critical-cves-last-7-days",
+    "https://apify.com/loamy_barista/vuln-feed-monitor/examples/enrich-cve-ids-with-kev-and-epss"
+   ],
+   "sample_run": "Platform run i7ZiuU8lb2xNVM7E4 on 2026-12-16: mode kev, last 30 days, 5 rows, 2.9 s, platform usage $0.0002."
+  }
+ ]
+}

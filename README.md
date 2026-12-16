@@ -28,5 +28,6 @@ Python and JavaScript examples and an `examples/` directory. Keel Data built the
 | [us-business-registry-kyb-monitor](us-business-registry-kyb-monitor/) | US state business registry search (Colorado, New York, Connecticut, Oregon) by name, ID or new registrations as flat JSON, with monitor mode for KYB status-change alerts | https://apify.com/loamy_barista/us-business-registry-kyb-monitor |
 | [oddsportal-results-odds-monitor](oddsportal-results-odds-monitor/) | OddsPortal (Odds Portal) finished-match results with average and best closing odds, implied probabilities and margin as flat JSON, with monitor mode for new results | https://apify.com/loamy_barista/oddsportal-results-odds-monitor |
 | [dataset-merge-dedupe](dataset-merge-dedupe/) | Merge Apify datasets, CSV, JSON and Google Sheets and remove duplicate rows by field, with an only-new monitor mode; a drop-in input match for dedup-datasets | https://apify.com/loamy_barista/dataset-merge-dedupe |
+| [vuln-feed-monitor](vuln-feed-monitor/) | New CVEs from the NVD joined with CISA KEV exploited status and FIRST EPSS exploit probability as flat JSON, with monitor mode for daily exploited-vulnerability alerts | https://apify.com/loamy_barista/vuln-feed-monitor |
 
 More folders are added one per day.

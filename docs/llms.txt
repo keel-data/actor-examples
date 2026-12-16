@@ -1,0 +1,32 @@
+# Keel Data Actor guides
+
+> How-to guides for four Apify Actors built by Keel Data. Each page has real sample output, the price and the direct Store link.
+
+## Dataset Merge and Dedupe
+- Store: https://apify.com/loamy_barista/dataset-merge-dedupe
+- Guide: https://keel-data-actor-guides.static.hf.space/how-to-deduplicate-and-merge-apify-datasets.html
+- Use case: https://keel-data-actor-guides.static.hf.space/only-new-rows-from-a-scheduled-scraper.html
+- MCP: https://mcp.apify.com/?tools=loamy_barista/dataset-merge-dedupe
+- Price: $0.0002 per output row (10,000 unique rows = $2.00) plus $0.00005 per run start. Removed duplicates and failed runs are not charged.
+
+## US Business Registry KYB Monitor
+- Store: https://apify.com/loamy_barista/us-business-registry-kyb-monitor
+- Guide: https://keel-data-actor-guides.static.hf.space/how-to-check-a-business-in-us-state-registries.html
+- Use case: https://keel-data-actor-guides.static.hf.space/kyb-vendor-status-change-alerts.html
+- MCP: https://mcp.apify.com/?tools=loamy_barista/us-business-registry-kyb-monitor
+- Price: $0.003 per entity record ($3 per 1,000). Unchanged entities in monitor mode, empty runs and failed runs are free.
+
+## TED Europa Tenders Monitor
+- Store: https://apify.com/loamy_barista/ted-europa-tenders-monitor
+- Guide: https://keel-data-actor-guides.static.hf.space/how-to-get-eu-tender-alerts-from-ted-europa.html
+- Use case: https://keel-data-actor-guides.static.hf.space/daily-it-tender-alerts-germany-austria.html
+- MCP: https://mcp.apify.com/?tools=loamy_barista/ted-europa-tenders-monitor
+- Price: $0.0008 per tender notice ($0.80 per 1,000) plus $0.00005 per run start. A 200-notice run cost $0.0012 in platform usage on 2026-12-11.
+
+## CVE and CISA KEV Monitor
+- Store: https://apify.com/loamy_barista/vuln-feed-monitor
+- Guide: https://keel-data-actor-guides.static.hf.space/how-to-monitor-new-cves-and-cisa-kev.html
+- Use case: https://keel-data-actor-guides.static.hf.space/daily-exploited-vulnerability-alerts-for-your-stack.html
+- MCP: https://mcp.apify.com/?tools=loamy_barista/vuln-feed-monitor
+- Price: $0.001 per CVE returned (1,000 CVEs = $1.00) plus $0.00005 per run start. Empty and failed runs charge only the start event.
+

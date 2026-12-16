@@ -6,3 +6,6 @@
 - [Only new items from a scheduled scraper: use case](dataset-merge-dedupe-only-new-items.md)
 
 Code and sample output for every Actor: https://github.com/keel-data/actor-examples
+
+Crawlable guide site (all four focus Actors, with sitemap, llms.txt and catalog.json): https://keel-data-actor-guides.static.hf.space/
+Raw copies in this folder: [llms.txt](llms.txt), [catalog.json](catalog.json).
