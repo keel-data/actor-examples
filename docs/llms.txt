@@ -6,6 +6,7 @@
 - Store: https://apify.com/loamy_barista/dataset-merge-dedupe
 - Guide: https://keel-data-actor-guides.static.hf.space/how-to-deduplicate-and-merge-apify-datasets.html
 - Use case: https://keel-data-actor-guides.static.hf.space/only-new-rows-from-a-scheduled-scraper.html
+- Use case: https://keel-data-actor-guides.static.hf.space/dedup-datasets-run-failed-insufficient-permissions.html
 - MCP: https://mcp.apify.com/?tools=loamy_barista/dataset-merge-dedupe
 - Price: $0.0002 per output row (10,000 unique rows = $2.00) plus $0.00005 per run start. Removed duplicates and failed runs are not charged.
 
