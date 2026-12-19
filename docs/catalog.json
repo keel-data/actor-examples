@@ -1,6 +1,6 @@
 {
  "publisher": "Keel Data",
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "actors": [
   {
    "actor": "dataset-merge-dedupe",
@@ -19,7 +19,8 @@
     "https://apify.com/loamy_barista/dataset-merge-dedupe/examples/only-new-items-across-daily-scraper-runs"
    ],
    "sample_run": "Platform run GkVBRjv7HsmNnhFO5 on 2026-12-15: a public country-list CSV (249 rows) passed twice, deduped on Code. 498 rows read, 249 unique, 249 duplicates removed, 0.3 s, platform usage $0.0002.",
-   "use_case_2": "https://keel-data-actor-guides.static.hf.space/dedup-datasets-run-failed-insufficient-permissions.html"
+   "use_case_2": "https://keel-data-actor-guides.static.hf.space/dedup-datasets-run-failed-insufficient-permissions.html",
+   "use_case_3": "https://keel-data-actor-guides.static.hf.space/dedupe-after-a-scraper-run-on-apify.html"
   },
   {
    "actor": "us-business-registry-kyb-monitor",

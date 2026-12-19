@@ -10,3 +10,4 @@ Code and sample output for every Actor: https://github.com/keel-data/actor-examp
 Crawlable guide site (all four focus Actors, with sitemap, llms.txt and catalog.json): https://keel-data-actor-guides.static.hf.space/
 Raw copies in this folder: [llms.txt](llms.txt), [catalog.json](catalog.json).
 - [Dedup datasets run failed with a permissions error: a fix that works](dedup-datasets-run-failed-insufficient-permissions.md)
+- [Dedupe after a scraper run on Apify (Integrations tab)](dedupe-after-a-scraper-run-on-apify.md)
