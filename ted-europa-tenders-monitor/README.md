@@ -12,18 +12,18 @@ Built by Keel Data. Store page: https://apify.com/loamy_barista/ted-europa-tende
 **Use it from an AI agent (MCP):** add `https://mcp.apify.com/?tools=loamy_barista/ted-europa-tenders-monitor` as a remote MCP server URL in any MCP client.
 
 ## Sample output
-Real output from a platform run on 2026-12-11 (run cMjPcjS1lSrrHNpX1, input CPV 72000000 IT services, countries DEU and
-AUT, open deadlines only; 29 notices matched; usage $0.0001). First 10 rows with the main fields:
+Real output from a platform run on 2026-12-20 (run DRp6I2IkDvzgxWsJB, input CPV 72000000 IT services, countries DEU and
+AUT, open deadlines only, maxItems 10; usage $0.00009). The 10 rows with the main fields:
 [sample-output.json](sample-output.json).
 
 | noticeId | country | title (English) | procedure | published | deadline | days left |
 |---|---|---|---|---|---|---|
-| 863709-2026 | DEU | App-Entwicklung klasseSachsen (AT) für die 5. Sächsische Lan | open | 2026-12-11 | 2026-12-22 | 11 |
-| 863543-2026 | DEU | Weiterentwicklung Adobe Experience Manager (AEM) | open | 2026-12-11 | 2027-01-14 | 34 |
-| 863183-2026 | AUT | VKS26 - Raumlizenzen mit Wartungs- und Entwicklungsleistung | open | 2026-12-11 | 2027-01-15 | 35 |
-| 863178-2026 | DEU | RV Endgeräte 2026 | open | 2026-12-11 | 2027-01-29 | 49 |
-| 862898-2026 | DEU | Taxiersoftware & Abrechnungsdienstleistung | open | 2026-12-11 | 2027-01-12 | 32 |
-| 861127-2026 | DEU | PACS - Lieferung, Installation und Inbetriebnahme eines PACS | open | 2026-12-11 | 2027-01-11 | 31 |
+| 884584-2026 | DEU | Überlassung von Lizenzen Jira (Data Center) und Confluence ( | open | 2026-12-18 | 2027-01-25 | 36 |
+| 883992-2026 | DEU | Digitale Straßenzustandserfassung | open | 2026-12-18 | 2027-01-19 | 30 |
+| 883936-2026 | DEU | Weiterentwicklung und Betrieb der Website sowie des Cybersic | open | 2026-12-18 | 2027-01-12 | 23 |
+| 883881-2026 | DEU | Subscription von Polarion Lizenzen 2027 - 2030 | open | 2026-12-18 | 2027-01-18 | 29 |
+| 883714-2026 | DEU | Bereitstellung einer workflowbasierten Plattform für Ambulan | open | 2026-12-18 | 2027-01-19 | 30 |
+| 883689-2026 | DEU | Unterstützungsleistungen Fachverfahren LernenBB auf Basis vo | open | 2026-12-18 | 2027-01-27 | 38 |
 
 Source: TED, ted.europa.eu (EU Publications Office, reuse under Commission Decision 2011/833/EU, CC BY 4.0).
 
