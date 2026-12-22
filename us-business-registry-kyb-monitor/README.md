@@ -12,20 +12,20 @@ Built by Keel Data. Store page: https://apify.com/loamy_barista/us-business-regi
 **Use it from an AI agent (MCP):** add `https://mcp.apify.com/?tools=loamy_barista/us-business-registry-kyb-monitor` as a remote MCP server URL in any MCP client.
 
 ## Sample output
-Real output from a platform run on 2026-12-14 (run RiSzxtCHJaGkzN916, default input: new registrations in the last 7 days,
-25 per state, 100 rows returned, platform usage $0.0001). Rows per state: CO 25, CT 25, NY 25, OR 25.
+Real output from a platform run on 2026-12-22 (run PhEvhymPXqEyiaw75, default input: new registrations in the last 7 days,
+92 rows returned, platform usage $0.0003). Rows per state: CO 20, CT 20, NY 20, OR 20, TX 12.
 First 10 rows with all fields: [sample-output.json](sample-output.json). First 8 rows:
 
 | State | Entity | Type | Status | Registered | City |
 |---|---|---|---|---|---|
-| CO | JINYUQS INC | Domestic Profit Corporation | Good Standing | 2026-12-14 | Greeley |
-| CO | MINSHENGQR INC | Domestic Profit Corporation | Good Standing | 2026-12-14 | Greeley |
-| CO | melangel, LLC | Domestic Limited Liability Company | Good Standing | 2026-12-14 | St. Augustine |
-| CO | Luvexa Inc | Domestic Profit Corporation | Good Standing | 2026-12-14 | DENVER |
-| CO | VeraHue INC | Domestic Profit Corporation | Good Standing | 2026-12-14 | Denver |
-| CO | SHUAIJUNQH INC | Domestic Profit Corporation | Good Standing | 2026-12-14 | Greeley |
-| CO | RUNGUIQF INC | Domestic Profit Corporation | Good Standing | 2026-12-14 | Evans |
-| CO | Keatty Labs LLC | Domestic Limited Liability Company | Good Standing | 2026-12-14 | Denver |
+| CO | SUMMIT CREST LLC | Domestic Limited Liability Company | Good Standing | 2026-12-22 | NORWOOD |
+| CO | Satorex Abrasives Inc | Domestic Profit Corporation | Good Standing | 2026-12-22 | DENVER |
+| CO | Halvino LLC | Domestic Limited Liability Company | Good Standing | 2026-12-22 | Denver |
+| CO | Dalian Yisen Logistics Equipment Manufacturing Co Ltd | Domestic Profit Corporation | Good Standing | 2026-12-22 | Denver |
+| CO | Jervona LLC | Domestic Limited Liability Company | Good Standing | 2026-12-22 | Boulder |
+| CO | Tamarack Commerce Inc | Domestic Profit Corporation | Good Standing | 2026-12-22 | DENVER |
+| CO | Kalvina LLC | Domestic Limited Liability Company | Good Standing | 2026-12-22 | Aurora |
+| CO | StarPower Inc. | Domestic Nonprofit Corporation | Good Standing | 2026-12-22 | Aspen |
 
 Sources: data.colorado.gov, data.ny.gov, data.ct.gov and data.oregon.gov (state open-data portals).
 
